@@ -1,4 +1,4 @@
-I decided to use VM Box + Vagrant + Singularity. This should make it relatively easy to run on my machine, LISA and potentially GCloud if we get that far.
+I decided to use VM Box + Vagrant + Singularity. This should make it relatively easy to run in a wide variety of environments (especially LISA).
 
 ## Building the singularity image
 
