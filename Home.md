@@ -1,1 +1,1 @@
-Some notes for the project
+Some notes for the project.
