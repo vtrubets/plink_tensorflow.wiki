@@ -19,12 +19,14 @@
 ### Params. 
 Latent dimension: 25. 
 Batch size: 1000
-Learning rate: 0.0001 - fails with above batch sizes. 
+Optimizer: ADAM with learning rate 0.0001
+
 
 ### Notes:
 04.10.2018:
   * Gradients are blowing up and `elbo` goes to `NaN`
-  * Lowering learning rate helps: `elbo` goes to `NaN` at a later epoch
+  * Lowering learning rate to 0.0001 helps: `elbo` goes to `NaN` at a later epoch
   * Decreasing batch size from 1000 to 500: does not help
   * Decreasing batch size from 1000 to 500, and changing all dense inputs to ELU's: does not help
+  * Changing to ELU's and adding a batch norm step prior to dense layer on encoder input: more stable but elbo still collapses.
 
