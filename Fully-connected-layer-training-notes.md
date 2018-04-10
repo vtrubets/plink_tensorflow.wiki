@@ -1,6 +1,6 @@
-## Dense-net
-### Baseline Architecture
-####Encoder
+# Dense-net
+## Baseline Architecture
+###Encoder
   * input layer of 9146, float32 coded, {0, 1, 2} values
   * 200 unit fully connected with ReLU
   * batch norm
@@ -8,7 +8,7 @@
   * dropout with 0.1
   * fully connected layer for 25-dimensional $\mu$; fully connected layer with softplus for 25-dimensional $\Sigma$
 
-####Decoder
+###Decoder
   * input layer of 25-dimensial float32 values sampled from $MVN(\mu, \Sigma)$
   * 200 unit fully connected with ReLU
   * batch norm
@@ -16,12 +16,12 @@
   * logits are a fully connected layer input to a binomial tfd variable
 
 
-#### Params. 
+### Params. 
 Latent dimension: 25. 
 Batch size: 1000
 Learning rate: 0.0001 - fails with above batch sizes. 
 
-#### Notes:
+### Notes:
 04.10.2018:
   * Gradients are blowing up and `elbo` goes to `NaN`
   * Lowering learning rate helps: `elbo` goes to `NaN` at a later epoch
