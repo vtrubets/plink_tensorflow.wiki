@@ -1,6 +1,6 @@
-# Dense-net
+
 ## Baseline Architecture
-###Encoder
+### Encoder
   * input layer of 9146, float32 coded, {0, 1, 2} values
   * 200 unit fully connected with ReLU
   * batch norm
@@ -8,7 +8,7 @@
   * dropout with 0.1
   * fully connected layer for 25-dimensional $\mu$; fully connected layer with softplus for 25-dimensional $\Sigma$
 
-###Decoder
+### Decoder
   * input layer of 25-dimensial float32 values sampled from $MVN(\mu, \Sigma)$
   * 200 unit fully connected with ReLU
   * batch norm
