@@ -29,4 +29,6 @@ Optimizer: ADAM with learning rate 0.0001
   * Decreasing batch size from 1000 to 500: does not help
   * Decreasing batch size from 1000 to 500, and changing all dense inputs to ELU's: does not help
   * Changing to ELU's and adding a batch norm step prior to dense layer on encoder input: more stable but elbo still collapses.
+  * Keeping the batch-norm-on-input, testing out SELU's:
+
 
