@@ -4,7 +4,7 @@ I decided to use VM Box + Vagrant + Singularity. This should make it relatively 
 
 ## Connecting to the Singularity image using vagrant
 
-### Binging a folder to the Singularity VM
+### Binding a folder to the Singularity VM
 This is necessary to make data available to the singularity VM.
 
 [Relevant Singularity docs](http://singularity.lbl.gov/docs-mount)
